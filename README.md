@@ -1,16 +1,51 @@
-## Hi there 👋
+<!-- Animated introduction -->
+<h1 align="center">Hi, I'm Akhil Yadav 👋</h1>
+<h3 align="center">Student Developer | Web Development | Exploring AI</h3>
 
-<!--
-**akhil0704ydv/akhil0704ydv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+useful+web+experiences;Learning+and+improving+every+day;Exploring+the+world+of+AI" alt="Typing introduction" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+
+- 🎓 Student developer interested in software and technology.
+- 🔭 Building **[Study Shelf](https://github.com/akhil0704ydv/study-self-)**.
+- 🌱 Learning web development and exploring AI.
+- 💡 I enjoy turning ideas into useful projects.
+- 📌 Open to learning, collaboration, and feedback.
+
+### 🚀 Featured Project
+
+<a href="https://github.com/akhil0704ydv/study-self-">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=akhil0704ydv&repo=study-self-&theme=github_dark&hide_border=true" alt="Study Shelf project card" />
+</a>
+
+### 🛠️ Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+### 📊 GitHub Overview
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akhil0704ydv&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akhil0704ydv&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+</p>
+
+### 🐍 Contribution Activity
+
+<p>
+  <img src="https://raw.githubusercontent.com/akhil0704ydv/akhil0704ydv/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
+</p>
+
+---
+
+<p align="center">
+  <i>“Learning by building. Improving with every commit.”</i>
+</p>
